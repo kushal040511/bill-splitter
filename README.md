@@ -1,1 +1,1 @@
-# bill-splitter
+# bill-splitters
